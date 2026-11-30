@@ -2,12 +2,12 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Профиль разработчика — Артём Волков</title>
+  <title>Профиль разработчика - Артём Волков</title>
 </head>
 <body>
 
   <header>
-    <h1>Артём Волков — Frontend-разработчик</h1>
+    <h1>Артём Волков - Frontend-разработчик</h1>
     <p>Собираю понятные и быстрые веб-интерфейсы</p>
 
     <nav aria-label="Навигация по профилю">
@@ -15,6 +15,7 @@
         <li><a href="#about">О себе</a></li>
         <li><a href="#skills">Навыки</a></li>
         <li><a href="#preview">Пример работы</a></li>
+        <li><a href="#application">Заявка</a></li>
         <li><a href="#contacts">Контакты</a></li>
         <li><a href="https://github.com/w4nd3rzz/homework">GitHub</a></li>
       </ul>
@@ -47,6 +48,38 @@
       <h2>Пример работы</h2>
       <img src="assets/images/d3opwDYH1NQ%20(1).jpg" alt="Скриншот моего проекта" width="200" height="180">
     </section>
+
+    <section id="application">
+      <h2>Оставить заявку</h2>
+      
+      <form action="#application">
+        <div>
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" autocomplete="name" minlength="2" maxlength="60" required>
+        </div>
+
+        <div>
+          <label for="email">Электронная почта</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        </div>
+
+        <div>
+          <label for="direction">Направление</label>
+          <select id="direction" name="direction" required>
+            <option value="" selected disabled>Выберите направление</option>
+            <option value="frontend">Frontend-разработка</option>
+            <option value="layout">Вёрстка сайта</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" minlength="10" maxlength="1000" rows="3"></textarea>
+        </div>
+
+        <button type="send">Отправить</button>
+      </form>
+    </section>
   </main>
 
   <footer id="contacts">
@@ -56,4 +89,3 @@
 
 </body>
 </html>
-
